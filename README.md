@@ -5,5 +5,8 @@
 
 ### Usage
 * npm install
-* npm start - Runs the application in development mode. Opens http://localhost/3000
-* npm run build - Builds the application for production to build the folder.
+* npm start - Runs the application in development mode at http://localhost:3000
+* npm run build - Builds the application for production into the `build` folder.
+* npm run preview - Serves the production build locally.
+
+Built with [Vite](https://vite.dev) (migrated from Create React App). Requires Node 20.19+ or 22.12+.
